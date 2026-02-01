@@ -219,6 +219,30 @@ import {
   executeSwap,
 } from "./okx/tools";
 
+// Import Torch tools & actions
+import {
+  torchListTokens,
+  torchGetToken,
+  torchBuyToken,
+  torchSellToken,
+  torchVoteToken,
+  torchStarToken,
+  torchCreateToken,
+  torchGetMessages,
+  torchPostMessage,
+} from "./torch/tools";
+import {
+  torchListTokensAction,
+  torchGetTokenAction,
+  torchBuyTokenAction,
+  torchSellTokenAction,
+  torchVoteTokenAction,
+  torchStarTokenAction,
+  torchCreateTokenAction,
+  torchGetMessagesAction,
+  torchPostMessageAction,
+} from "./torch/actions";
+
 // Define and export the plugin
 const DefiPlugin = {
   name: "defi",
@@ -338,6 +362,17 @@ const DefiPlugin = {
     getLiquidity,
     getChainData,
     executeSwap,
+
+    // Torch methods
+    torchListTokens,
+    torchGetToken,
+    torchBuyToken,
+    torchSellToken,
+    torchVoteToken,
+    torchStarToken,
+    torchCreateToken,
+    torchGetMessages,
+    torchPostMessage,
   },
 
   // Combine all actions
@@ -443,6 +478,17 @@ const DefiPlugin = {
     getLiquidityAction,
     getChainDataAction,
     executeSwapAction,
+
+    // Torch actions
+    torchListTokensAction,
+    torchGetTokenAction,
+    torchBuyTokenAction,
+    torchSellTokenAction,
+    torchVoteTokenAction,
+    torchStarTokenAction,
+    torchCreateTokenAction,
+    torchGetMessagesAction,
+    torchPostMessageAction,
   ],
 
   // Initialize function
